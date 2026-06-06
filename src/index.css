@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Bento Grid visual utilities */
+.glow-amber {
+  box-shadow: 0 0 50px -12px rgba(245, 158, 11, 0.15);
+}
+
+.glow-blue {
+  box-shadow: 0 0 50px -12px rgba(56, 189, 248, 0.1);
+}
+
+.bento-card {
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(51, 65, 85, 0.6); /* border-slate-700/60 */
+  border-radius: 24px; /* rounded-3xl */
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  border-color: rgba(245, 158, 11, 0.4); /* border-amber-500/40 */
+  background-color: rgba(15, 23, 42, 0.85);
+  box-shadow: 0 12px 40px -12px rgba(245, 158, 11, 0.1);
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #020617; /* slate-950 */
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #334155; /* slate-700 */
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b; /* amber-500 */
+}
+
+/* Smooth scrolling & Transitions */
+html {
+  scroll-behavior: smooth;
+  background-color: #020617; /* slate-950 */
+  color: #f8fafc; /* slate-50 */
+  transition: background-color 300ms ease, color 300ms ease;
+}
+
+/* Light Mode scrollbar overrides active when light-mode-active is on html */
+.light-mode-active::-webkit-scrollbar-track {
+  background: #f8fafc !important;
+}
+.light-mode-active::-webkit-scrollbar-thumb {
+  background: #cbd5e1 !important;
+}
+.light-mode-active::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b !important;
+}
+
+
